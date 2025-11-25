@@ -6,12 +6,15 @@ import { Toaster } from 'sonner';
 
 function App() {
  return (
+<>
+  <Toaster richColors/> 
   <BrowserRouter>
     <Routes>
       <Route path='/' element={<HomePage />} />
       <Route path='*' element={<NotFound />} />
     </Routes>
   </BrowserRouter>
+  </>
  );
 };
 
